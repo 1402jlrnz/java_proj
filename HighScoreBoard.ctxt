@@ -1,0 +1,11 @@
+#BlueJ class context
+comment0.target=HighScoreBoard
+comment1.params=initialHighScore
+comment1.target=HighScoreBoard(int)
+comment2.params=newHighScore
+comment2.target=void\ setHighScore(int)
+comment3.params=
+comment3.target=void\ updateImage()
+comment4.params=c
+comment4.target=void\ setTextColor(greenfoot.Color)
+numComments=5
